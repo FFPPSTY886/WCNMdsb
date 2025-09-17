@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>梭罗草 - 植物介绍</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2D5D2A',
+                        secondary: '#7A9E7E',
+                        accent: '#D4E7C5',
+                        neutral: '#F5F5F0',
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                        serif: ['Noto Serif SC', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+            }
+            .bg-blur {
+                backdrop-filter: blur(8px);
+            }
+            .transition-custom {
+                transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-neutral font-sans text-gray-800">
+    <!-- 顶部导航 -->
+    <header class="sticky top-0 z-50 bg-white/80 bg-blur shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <h1 class="text-primary font-serif font-bold text-xl md:text-2xl">植物图鉴</h1>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#overview" class="text-gray-700 hover:text-primary transition-custom"><i class="fa fa-leaf mr-1"></i> 植物概述</a></li>
+                    <li><a href="https://www.cvh.ac.cn" target="_blank" class="text-gray-700 hover:text-primary transition-custom"><i class="fa fa-external-link mr-1"></i> 国家数字植物馆</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 英雄区域 -->
+    <section class="relative h-[60vh] min-h-[400px] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://picsum.photos/id/152/1600/900" alt="自然风景背景" class="w-full h-full object-cover opacity-50">
+            <div class="absolute inset-0 bg-gradient-to-r from-primary/70 to-transparent"></div>
+        </div>
+        <div class="container mx-auto px-4 z-10 text-center md:text-left md:max-w-2xl">
+            <h1 class="text-[clamp(2rem,5vw,3.5rem)] font-serif font-bold text-white text-shadow mb-4">梭罗草</h1>
+            <p class="text-[clamp(1rem,2vw,1.25rem)] text-white/90 text-shadow mb-8">探索这种独特草本植物的生态特征与自然价值</p>
+            <a href="#overview" class="inline-block bg-white text-primary font-medium px-6 py-3 rounded-full shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-custom">
+                了解更多 <i class="fa fa-arrow-down ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- 植物概述部分 -->
+    <section id="overview" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-serif font-bold text-primary mb-4">植物概述</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                <div class="order-2 md:order-1">
+                    <p class="text-lg mb-6 leading-relaxed">
+                        梭罗草（学名：<em>Kengyilia thoroldiana</em>）是禾本科仲彬草属的多年生草本植物，主要分布于中国青藏高原海拔3800-5200米的高海拔地区。
+                    </p>
+                    <p class="text-lg mb-6 leading-relaxed">
+                        这种植物具有很强的抗逆性，能够适应高寒、干旱的恶劣环境，是高原生态系统的重要组成部分。其须根发达，秆直立，高可达60厘米，叶片内卷，呈灰绿色。
+                    </p>
+                    <p class="text-lg mb-6 leading-relaxed">
+                        梭罗草不仅在保持高原水土方面发挥着重要作用，还是当地畜牧业的重要饲料来源。同时，由于其独特的生存机制，梭罗草也是植物抗逆性研究的重要材料。
+                    </p>
+                    <div class="mt-8">
+                        <a href="https://www.cvh.ac.cn" target="_blank" class="inline-flex items-center bg-primary text-white font-medium px-6 py-3 rounded-lg shadow hover:bg-primary/90 transform hover:-translate-y-1 transition-custom">
+                            查看国家数字植物馆的详细信息 <i class="fa fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2">
+                    <div class="relative group">
+                        <img src="https://p9-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/7cdf44c425964499b8fb54a8fcad215c.jpg~tplv-a9rns2rl98-24:720:720.image?rk3s=1fb89129&x-expires=1758705492&x-signature=5sCAR4H4HXb4qVWP4qThvhSXSOo%3D" 
+                             alt="梭罗草植物标本" 
+                             class="w-full h-auto rounded-lg shadow-xl object-cover transform group-hover:scale-105 transition-custom">
+                        <div class="absolute -bottom-4 -right-4 bg-accent p-4 rounded-lg shadow-md">
+                            <p class="font-serif font-medium text-primary">梭罗草标本</p>
+                            <p class="text-sm text-gray-600">保存状态：完好</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 特征亮点 -->
+    <section class="py-16 bg-accent/30">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-serif font-bold text-primary mb-4">植物特征</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-custom">
+                    <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-pagelines text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-serif font-bold text-lg mb-2">形态特征</h3>
+                    <p>秆直立，高30-60厘米，叶片内卷，质地较硬，上面微粗糙，下面光滑。</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-custom">
+                    <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-map-marker text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-serif font-bold text-lg mb-2">生长环境</h3>
+                    <p>主要生长在海拔3800-5200米的高山草甸、山坡草地及河滩砾石地。</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-custom">
+                    <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-globe text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-serif font-bold text-lg mb-2">分布范围</h3>
+                    <p>分布于中国青海、西藏、甘肃等青藏高原地区，适应性强。</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-custom">
+                    <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-leaf text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-serif font-bold text-lg mb-2">生态价值</h3>
+                    <p>是高原生态系统的重要组成部分，具有保持水土和饲料价值。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-primary text-white py-10">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="font-serif font-bold text-xl mb-2">梭罗草介绍</h3>
+                    <p class="text-white/80">探索植物世界的奥秘</p>
+                </div>
+                <div class="flex flex-col items-center md:items-end">
+                    <p class="mb-2">了解更多植物信息</p>
+                    <a href="https://www.cvh.ac.cn" target="_blank" class="inline-flex items-center text-accent hover:underline">
+                        <i class="fa fa-external-link mr-1"></i> 中国国家数字植物馆
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-white/20 mt-8 pt-8 text-center text-white/60 text-sm">
+                <p>© 2023 植物图鉴 | 梭罗草介绍页面</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="backToTop" class="fixed bottom-6 right-6 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-custom">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // 返回顶部按钮功能
+        const backToTopButton = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.remove('opacity-100', 'visible');
+                backToTopButton.classList.add('opacity-0', 'invisible');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
